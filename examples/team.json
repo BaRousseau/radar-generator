@@ -1,0 +1,19 @@
+{
+  "persons": [
+    {
+      "name": "John Doe",
+      "color": "#9B59B6",
+      "photo": "",
+      "skills": [
+        {
+          "name": "Python",
+          "level": 85
+        },
+        {
+          "name": "Docker",
+          "level": 70
+        }
+      ]
+    }
+  ]
+}

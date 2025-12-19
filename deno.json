@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "tasks": {
+    "start": "deno run --allow-read --allow-write --allow-env src/main.js"
+  },
+  "imports": {
+    "d3": "npm:d3@^7.9.0",
+    "jsdom": "npm:jsdom@^25.0.1"
+  },
+  "fmt": {
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "lint": {
+    "rules": {
+      "tags": ["recommended"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Output directory
+/output
+
+# Deno cache
+.deno/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
